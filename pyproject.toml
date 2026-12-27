@@ -1,0 +1,51 @@
+[project]
+name = "talentpath"
+version = "0.1.0"
+description = "Grounded multi-agent HR career-pathing system with an evaluation harness"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Agrim Patil" }]
+
+dependencies = [
+    "langgraph>=0.2",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "rich>=13.7",
+    "typer>=0.12",
+    "grandalf>=0.8",
+]
+
+[project.optional-dependencies]
+# Real LLM (offline runs use the built-in MockLLM and need none of these)
+anthropic = ["anthropic>=0.40", "langchain-anthropic>=0.2", "tiktoken>=0.7"]
+# Real knowledge-graph backend (default is the in-memory LocalGraph)
+neo4j = ["neo4j>=5.20"]
+# Real vector retriever (default is the token-overlap LocalRetriever)
+vector = ["chromadb>=0.5", "sentence-transformers>=3.0"]
+# FastAPI backend (Phase 4)
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.5",
+    "mypy>=1.10",
+]
+# Optional: observability + fine-tuning experiments
+obs = ["langsmith>=0.1", "opentelemetry-sdk>=1.25"]
+ft = ["peft>=0.11", "transformers>=4.42", "datasets>=2.20"]
+
+[project.scripts]
+talentpath = "talentpath.cli:app"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

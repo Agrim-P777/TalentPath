@@ -1,0 +1,9 @@
+{
+  "employee_id": "emp_0001",
+  "name": "[synthetic]",
+  "occupation": "Software Developer",
+  "years_experience": 3,
+  "skills": ["Python", "SQL", "REST APIs", "Git", "unit testing"],
+  "interests": ["system design", "cloud"],
+  "request": "Suggest a 2-year career path and the top 5 skill gaps."
+}

@@ -1,0 +1,36 @@
+occupation,skill,essential
+Senior Software Developer,system design,true
+Senior Software Developer,mentoring,true
+Senior Software Developer,code review,true
+Senior Software Developer,cloud architecture,true
+Software Architect,system design,true
+Software Architect,cloud architecture,true
+Software Architect,architecture patterns,true
+Data Scientist,Python,true
+Data Scientist,machine learning,true
+Data Scientist,statistics,true
+Data Scientist,data pipelines,true
+Analytics Engineer,SQL,true
+Analytics Engineer,data pipelines,true
+Analytics Engineer,Python,true
+Analytics Engineer,data modeling,true
+Product Manager,product strategy,true
+Product Manager,roadmapping,true
+Product Manager,user research,true
+Product Manager,stakeholder management,true
+DevOps Engineer,CI/CD,true
+DevOps Engineer,containers,true
+DevOps Engineer,infrastructure as code,true
+DevOps Engineer,cloud,true
+Site Reliability Engineer,CI/CD,true
+Site Reliability Engineer,cloud,true
+Site Reliability Engineer,monitoring,true
+Site Reliability Engineer,infrastructure as code,true
+Engineering Manager,people management,true
+Engineering Manager,performance management,true
+Engineering Manager,project planning,true
+Engineering Manager,mentoring,true
+Technical Lead,system design,true
+Technical Lead,people management,true
+Technical Lead,project planning,true
+Technical Lead,mentoring,true

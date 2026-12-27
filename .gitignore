@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env & secrets
+.env
+*.key
+
+# Data (large / licensed — do not commit ESCO dumps)
+data/esco/
+data/chroma/
+data/corpus_raw/
+data/profiles.json
+*.db
+
+# Eval + traces output
+eval_runs/
+traces/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
