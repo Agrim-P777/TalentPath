@@ -45,6 +45,9 @@ target-version = "py311"
 [tool.pytest.ini_options]
 addopts = "-q"
 testpaths = ["tests"]
+# Put the project root (for the top-level `eval` package) and `src` on sys.path
+# so tests import them without path hacks, regardless of the invocation directory.
+pythonpath = [".", "src"]
 
 [build-system]
 requires = ["setuptools>=68"]
